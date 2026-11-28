@@ -1,0 +1,19 @@
+{
+  "name": "tiktok-liquid-glass-frontend",
+  "version": "1.0.0",
+  "description": "TikTok Alternative Client with Liquid Glass UI and Mod Controls",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "tiktok-mod",
+    "liquid-glass",
+    "ui-prototype",
+    "region-spoofer",
+    "streak-keeper"
+  ],
+  "author": "Zaqod Team",
+  "license": "MIT"
+}
